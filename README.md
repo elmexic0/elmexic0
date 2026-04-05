@@ -1,4 +1,12 @@
-## Hi there 👋
+👋 Hi, I'm Arsen Mamaev
+
+📍 Moscow, Russia
+💼 4 years of commercial experience
+
+C# · C++ · Python
+Building things that work, not just things that compile.
+
+Semi-middle, growing fast.
 
 <!--
 **elmexic0/elmexic0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
